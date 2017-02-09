@@ -1,1 +1,1 @@
-Welcome to the hma-prototype wiki!
+Todo: migrate contents from WABI
