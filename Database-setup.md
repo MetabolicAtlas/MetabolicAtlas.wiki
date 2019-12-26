@@ -155,7 +155,5 @@ Each model is stored in separated database.
 6) add the model in the function componentDBserializerSelector() (views.py) and create custom serializers (serializers.py and serializers_rc.py) if needed
 
 7) add Data about the model in the frontend page: (TO BE SIMPLIFIED)
-  - add the model in the dictionnary 'starredComponent' of GEMBrowser.vue
-  - add the model in the dictionnaries 'mainTableKey' and 'externalIDTableKey' of Metabolite.vue, Enzyme.vue, Reaction.vue
-  - add the model in the dictionnary 'tableStructure' of CloseInteractionPartners.vue
-  - add the model in the dictionnaries 'compartmentOrder', (optional)'systemOrder', and 'selectedElementDataKeys' of MapViewer.vue
+  - add the model in the dictionaries 'mainTableKey' and 'externalIDTableKey' of Metabolite.vue, Enzyme.vue, Reaction.vue
+  - add the model in the dictionary 'selectedElementDataKeys' of SideBarDataPanels.vue
